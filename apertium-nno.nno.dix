@@ -73246,6 +73246,7 @@
 <e lm="karbonadedeig"><i>karbonadedeig</i><par n="ep__n"/></e>
 <e lm="karbonadesmørbrød"><i>karbonadesmørbrød</i><par n="ty_\s__n"/></e>
 <e lm="karbonat"><i>karbonat</i><par n="ty__n"/></e>
+<e lm="bikarbonat"><i>bikarbonat</i><par n="ty__n"/></e>
 <e lm="karbondioksidassimilasjon"><i>karbondioksidassimilasjon</i><par n="ep_\s__n"/></e>
 <e lm="karbonmonoksid"><i>karbonmonoksid</i><par n="ty__n"/></e>
 <e lm="karbonoksid"><i>karbonoksid</i><par n="ty__n"/></e>
@@ -90082,7 +90083,9 @@
 <e lm="virilitet"><i>virilitet</i><par n="ep_\s__n"/></e>
 <e lm="virkefelt"><i>virkefelt</i><par n="ty__n"/></e>
 <e lm="virolog"><i>virolog</i><par n="ep__n"/></e>
+<e lm="nefrolog"><i>nefrolog</i><par n="ep__n"/></e>
 <e lm="virologi"><i>virologi</i><par n="ep__n"/></e>
+<e lm="nefrologi"><i>nefrologi</i><par n="ep__n"/></e>
 <e lm="virtuos"><i>virtuos</i><par n="pels__n"/></e>
 <e lm="virtuoseri"><i>virtuoseri</i><par n="ty__n"/></e>
 <e lm="virtuositet"><i>virtuositet</i><par n="ep_\s__n"/></e>
@@ -143316,6 +143319,7 @@
 <e lm="kibbing"><i>kibbing</i><par n="yting_\s__n"/></e>
 <e lm="kiking"><i>kiking</i><par n="yting_\s__n"/></e>
 <e lm="kikking"><i>ki</i><par n="kk_k_sub"/><i>ing</i><par n="yting_\s__n"/></e>
+<e lm="blikking"><i>blikking</i><par n="yting_\s__n"/></e>
 <e lm="kikning"><i>kikning</i><par n="yting_\s__n"/></e>
 <e lm="kikring"><i>kikring</i><par n="yting_\s__n"/></e>
 <e lm="kiksing"><i>kiksing</i><par n="yting_\s__n"/></e>
