@@ -78829,6 +78829,7 @@
 <e lm="nordbu"><i>nordbu</i><par n="ep__n"/></e>
 <e lm="nordende"><i>nordend</i><par n="r/e__n"/></e>
 <e lm="nordfjording"><i>nordfjording</i><par n="ep__n"/></e>
+<e lm="bugøyfjording"><i>bugøyfjording</i><par n="ep__n"/></e>
 <e lm="nordhimmel"><i>nordhim</i><par n="rum/mel__n"/></e>
 <e lm="nordisme"><i>nordism</i><par n="r/e__n"/></e>
 <e lm="nordist"><i>nordist</i><par n="ep__n"/></e>
@@ -90642,7 +90643,10 @@
 <e lm="økokatastrofe"><i>økokatastrof</i><par n="r/e__n"/></e>
 <e lm="økokrise"><i>økokris</i><par n="od/e__n"/></e>
 <e lm="økolog"><i>økolog</i><par n="ep__n"/></e>
+<e lm="museolog"><i>museolog</i><par n="ep__n"/></e>
 <e lm="økologi"><i>økologi</i><par n="ep__n"/></e>
+
+<e lm="museologi"><i>museologi</i><par n="ep__n"/></e>
 <e lm="økonom"><i>økonom</i><par n="ep__n"/></e>
 <e lm="sjeføkonom"><i>sjeføkonom</i><par n="ep__n"/></e>
 <e lm="økonometri"><i>økonometri</i><par n="ep__n"/></e>
