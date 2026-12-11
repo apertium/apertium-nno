@@ -39115,6 +39115,7 @@
 <e lm="fleirkulturell">  <i>fleirkulturel</i><par n="ideel/l__adj"/></e>
 <e lm="ideell">  <i>ideel</i><par n="ideel/l__adj"/></e>
 <e lm="parallell">  <i>parallel</i><par n="ideel/l__adj"/></e>
+<e lm="kontraktuell">  <i>kontraktuel</i><par n="ideel/l__adj"/></e>
 
 <e lm="irrasjonell">             <i>irrasjonel</i><par n="ideel/l__adj"/></e>
 <e lm="urasjonell">             <i>urasjonel</i><par n="ideel/l__adj"/></e>
@@ -55309,6 +55310,7 @@
 <e lm="småfeit">	<i>småfeit</i>	<par n="auditiv__adj"/> </e>
 <e lm="skumvåt">	<i>skumvåt</i>	<par n="auditiv__adj"/> </e>
 <e lm="subversiv">	<i>subversiv</i>	<par n="auditiv__adj"/> </e>
+<e lm="aversiv">	<i>aversiv</i>	<par n="auditiv__adj"/> </e>
 <e lm="rekursiv">	<i>rekursiv</i>	<par n="auditiv__adj"/> </e>
 <e lm="perkussiv">	<i>perkussiv</i>	<par n="auditiv__adj"/> </e>
 <e lm="reduktiv">	<i>reduktiv</i>	<par n="auditiv__adj"/> </e>
@@ -72259,6 +72261,7 @@
 <e lm="inseminant"><i>inseminant</i><par n="ep__n"/></e>
 <e lm="inseminasjon"><i>inseminasjon</i><par n="ep_\s__n"/></e>
 <e lm="inseminør"><i>inseminør</i><par n="ep__n"/></e>
+<e lm="prokrastinør"><i>prokrastinør</i><par n="ep__n"/></e>
 <e lm="inserat"><i>inserat</i><par n="ty__n"/></e>
 <e lm="insignium"><i>insigni</i><par n="podi/um__n"/></e>
 <e lm="insinuant"><i>insinuant</i><par n="ep__n"/></e>
@@ -73851,6 +73854,7 @@
 <e lm="kjøv"><i>kjøv</i><par n="ty__n"/></e>
 <e lm="klabautermann"><i>klabauterm</i><par n="m/ann__n"/></e>
 <e lm="klabb"><i>klabb</i><par n="ep__n"/></e>
+<e lm="babb"><i>babb</i><par n="ep__n"/></e>
 <e lm="klabbeføre"><i>klabbefør</i><par n="l/e__n"/></e>
 <e lm="kladas"><i>kladas</i><par n="pels__n"/></e>
 <e lm="kladd"><i>kladd</i><par n="ep__n"/></e>
@@ -75778,6 +75782,7 @@
 <e lm="kåseri"><i>kåseri</i><par n="ty__n"/></e>
 <e lm="kåsør"><i>kåsør</i><par n="ep__n"/></e>
 <e lm="kø"><i>kø</i><par n="ep_no-cp__n"/></e>
+<e lm="paikø"><i>paikø</i><par n="ep_no-cp__n"/></e>
 <e lm="køkultur"><i>køkultur</i><par n="ep__n"/></e>
 <e lm="kølapp"><i>kølapp</i><par n="ep__n"/></e>
 <e lm="kønummer"><i>kønummer</i><par n="ty__n"/></e>
@@ -94907,6 +94912,7 @@
 <e lm="vinstre"><i>vinstr</i><par n="høgr/e__n"/></e>
 <e lm="ullplagg"><i>ullplagg</i><par n="ty__n"/></e>
 <e lm="køståing"><i>køståing</i><par n="yting_\s__n"/></e>
+<e lm="ståing"><i>ståing</i><par n="yting_\s__n"/></e>
 <e lm="splitting"><i>splitting</i><par n="yting_\s__n"/></e>
 <e lm="visetone"><i>viseton</i><par n="r/e__n"/></e>
 <e lm="trommestikke"><i>trommestikk</i><par n="lø/e__n"/></e>
